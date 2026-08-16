@@ -1,4 +1,4 @@
-## Hi there 👋
+## LH
 
 <!--
 **LH-and-FPGA/LH-and-FPGA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
